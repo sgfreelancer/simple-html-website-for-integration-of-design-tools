@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Design Tools Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #555;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #222;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    .card iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Design Tools Hub</h1>
+  <p>Integrate and explore your favorite design tools</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Tools</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+  <h2>Available Tools</h2>
+
+  <div class="tools">
+
+    <!-- Figma Embed -->
+    <div class="card">
+      <h3>Figma Design</h3>
+      <iframe src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/file/your-file-link"></iframe>
+      <p>Collaborative UI/UX design tool</p>
+    </div>
+
+    <!-- Canva (placeholder) -->
+    <div class="card">
+      <h3>Canva</h3>
+      <iframe src="https://www.canva.com"></iframe>
+      <p>Create social media graphics easily</p>
+    </div>
+
+    <!-- Custom Tool -->
+    <div class="card">
+      <h3>Custom Tool</h3>
+      <iframe src="https://example.com"></iframe>
+      <p>Add your own design tool here</p>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 Design Tools Hub</p>
+</footer>
+
+</body>
+</html>
